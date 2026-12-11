@@ -1,6 +1,6 @@
 cask "curvebook" do
-  version "0.1.0-beta.3"
-  sha256 "a2891e321322e97b401dea39ee96ab79879a17e7c809d7958f803893cd17485f"
+  version "0.1.0-beta.4"
+  sha256 "2b213fe622cf2172b8d663cdc73b6cd7c7b1195bb2b0b19a8258f5989e86e42e"
 
   url "https://github.com/HauserGroup/curvebook/releases/download/v#{version}/curvebook-#{version}-macos-universal.dmg",
       verified: "github.com/HauserGroup/curvebook/"
